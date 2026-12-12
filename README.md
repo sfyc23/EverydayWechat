@@ -12,7 +12,7 @@
 在北京地区求一份 Python & Android 的工作岗位。  
 加微信：[地址](https://raw.githubusercontent.com/sfyc23/image/master/vlog/20190614125724.png)。
 
-[版本更新日志](https://github.com/sfyc23/EverydayWechat/blob/master/hostory.md)
+[版本更新日志](history.md)
 
 最近搞了一个类似，但功能不一样的项目：[微信加群助手](https://github.com/sfyc23/WechatAddGroupHelper)。  
 欢迎大家 star。
