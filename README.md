@@ -79,7 +79,7 @@
 
 
 ## 项目配置
-目前项目所有的配置都是在 **[_config.yaml](https://github.com/sfyc23/EverydayWechat/blob/master/_config.yaml)** 文件中。    
+目前项目所有的配置都是在 **[_config.yaml](https://github.com/sfyc23/EverydayWechat/blob/master/everyday_wechat/_config.yaml)** 文件中。    
 配置文件请严格遵循 yaml 语法格式，yaml 学习地址:  
 <https://ansible-tran.readthedocs.io/en/latest/docs/YAMLSyntax.html>    
 <http://einverne.github.io/post/2015/08/yaml.html>
