@@ -12,7 +12,7 @@
 在北京地区求一份 Python & Android 的工作岗位。  
 加微信：[地址](https://raw.githubusercontent.com/sfyc23/image/master/vlog/20190614125724.png)。
 
-[版本更新日志](https://github.com/sfyc23/EverydayWechat/blob/master/hostory.md)
+[版本更新日志](history.md)
 
 最近搞了一个类似，但功能不一样的项目：[微信加群助手](https://github.com/sfyc23/WechatAddGroupHelper)。  
 欢迎大家 star。
@@ -79,7 +79,7 @@
 
 
 ## 项目配置
-目前项目所有的配置都是在 **[_config.yaml](https://github.com/sfyc23/EverydayWechat/blob/master/_config.yaml)** 文件中。    
+目前项目所有的配置都是在 **[_config.yaml](https://github.com/sfyc23/EverydayWechat/blob/master/everyday_wechat/_config.yaml)** 文件中。    
 配置文件请严格遵循 yaml 语法格式，yaml 学习地址:  
 <https://ansible-tran.readthedocs.io/en/latest/docs/YAMLSyntax.html>    
 <http://einverne.github.io/post/2015/08/yaml.html>
